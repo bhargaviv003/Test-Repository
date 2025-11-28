@@ -1,0 +1,2 @@
+ls -lt
+sudo su -
